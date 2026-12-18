@@ -1,0 +1,618 @@
+{
+	"tempHash": "0044F3E0FE32703F",
+	"tbluHash": "0043E8E5D339DE95",
+	"patch": [
+		{
+			"SubEntityOperation": [
+				"5346c6096750e594",
+				{
+					"SetPropertyValue": {
+						"property_name": "m_rVisibleCondition",
+						"value": "cafe4e1b4a4ccd49"
+					}
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"78eb6a6ac90fa8ec",
+				{
+					"PatchArrayPropertyValue": [
+						"m_aSubactions",
+						[
+							{
+								"AddItemAfter": [
+									"5346c6096750e594",
+									"cafea96915e90583"
+								]
+							}
+						]
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"52384c6bdd6e8759",
+				{
+					"AddPropertyAliasConnection": [
+						"Action01KeywordA_Eval",
+						{
+							"originalProperty": "m_eUsableConditionKeywordsBehaviorA",
+							"originalEntity": "cafea96915e90583"
+						}
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"52384c6bdd6e8759",
+				{
+					"AddPropertyAliasConnection": [
+						"Action01KeywordB_Eval",
+						{
+							"originalProperty": "m_eUsableConditionKeywordsBehaviorB",
+							"originalEntity": "cafea96915e90583"
+						}
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"52384c6bdd6e8759",
+				{
+					"AddPropertyAliasConnection": [
+						"Action01_KeywordA",
+						{
+							"originalProperty": "m_rKeywords",
+							"originalEntity": "cafe57d53f5ebb41"
+						}
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"52384c6bdd6e8759",
+				{
+					"AddPropertyAliasConnection": [
+						"Action01_KeywordA",
+						{
+							"originalProperty": "m_rUsableConditionKeywordsA",
+							"originalEntity": "cafea96915e90583"
+						}
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"52384c6bdd6e8759",
+				{
+					"AddPropertyAliasConnection": [
+						"Action01_KeywordA",
+						{
+							"originalProperty": "m_rKeywords",
+							"originalEntity": "cafea96915e90583"
+						}
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"52384c6bdd6e8759",
+				{
+					"AddPropertyAliasConnection": [
+						"Action01_KeywordB",
+						{
+							"originalProperty": "m_rUsableConditionKeywordsB",
+							"originalEntity": "cafea96915e90583"
+						}
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"52384c6bdd6e8759",
+				{
+					"AddPropertyAliasConnection": [
+						"m_RuntimeNetworkResourceIDA",
+						{
+							"originalProperty": "m_RuntimeNetworkResourceID",
+							"originalEntity": "cafea96915e90583"
+						}
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"52384c6bdd6e8759",
+				{
+					"AddPropertyAliasConnection": [
+						"m_VrMotionProgress",
+						{
+							"originalProperty": "m_vrMotionProgress",
+							"originalEntity": "cafea96915e90583"
+						}
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"52384c6bdd6e8759",
+				{
+					"AddPropertyAliasConnection": [
+						"m_VrPromptSpatial",
+						{
+							"originalProperty": "m_rVrPromptLocationOverride",
+							"originalEntity": "cafea96915e90583"
+						}
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"52384c6bdd6e8759",
+				{
+					"AddPropertyAliasConnection": [
+						"m_bAlignVertically",
+						{
+							"originalProperty": "m_bAlignVertically",
+							"originalEntity": "cafea96915e90583"
+						}
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"52384c6bdd6e8759",
+				{
+					"AddPropertyAliasConnection": [
+						"m_bApplyPromptDescriptionText",
+						{
+							"originalProperty": "m_bApplyPromptDescriptionText",
+							"originalEntity": "cafea96915e90583"
+						}
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"52384c6bdd6e8759",
+				{
+					"AddPropertyAliasConnection": [
+						"m_bCanBeOperatedFromAnyAngle",
+						{
+							"originalProperty": "m_bCanBeOperatedFromAnyAngle",
+							"originalEntity": "cafea96915e90583"
+						}
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"52384c6bdd6e8759",
+				{
+					"AddPropertyAliasConnection": [
+						"m_bIgnoreCollision",
+						{
+							"originalProperty": "m_bIgnoreCollision",
+							"originalEntity": "cafea96915e90583"
+						}
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"52384c6bdd6e8759",
+				{
+					"AddPropertyAliasConnection": [
+						"m_bOverrideInteractionRange",
+						{
+							"originalProperty": "m_bOverrideInteractionRange",
+							"originalEntity": "cafea96915e90583"
+						}
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"52384c6bdd6e8759",
+				{
+					"AddPropertyAliasConnection": [
+						"m_eActionGroupIcon01",
+						{
+							"originalProperty": "m_eActionGroupIcon",
+							"originalEntity": "cafea96915e90583"
+						}
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"52384c6bdd6e8759",
+				{
+					"AddPropertyAliasConnection": [
+						"m_fAdditionalAlignRadius",
+						{
+							"originalProperty": "m_fAdditionalAlignRadius",
+							"originalEntity": "cafea96915e90583"
+						}
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"52384c6bdd6e8759",
+				{
+					"AddPropertyAliasConnection": [
+						"m_fOverrideInteractionRangeValue",
+						{
+							"originalProperty": "m_fOverrideInteractionRangeValue",
+							"originalEntity": "cafea96915e90583"
+						}
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"52384c6bdd6e8759",
+				{
+					"AddPropertyAliasConnection": [
+						"m_pPerceptibleSpatial",
+						{
+							"originalProperty": "m_pPerceptibleSpatial",
+							"originalEntity": "cafea96915e90583"
+						}
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"52384c6bdd6e8759",
+				{
+					"AddPropertyAliasConnection": [
+						"m_rContextLocation",
+						{
+							"originalProperty": "m_rContextLocation",
+							"originalEntity": "cafea96915e90583"
+						}
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"52384c6bdd6e8759",
+				{
+					"AddPropertyAliasConnection": [
+						"m_rContextObjectSpatial",
+						{
+							"originalProperty": "m_rContextObjectSpatial",
+							"originalEntity": "cafea96915e90583"
+						}
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"52384c6bdd6e8759",
+				{
+					"AddPropertyAliasConnection": [
+						"m_rPromptDescriptionTextResource",
+						{
+							"originalProperty": "m_rPromptDescriptionTextResource",
+							"originalEntity": "cafea96915e90583"
+						}
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"52384c6bdd6e8759",
+				{
+					"AddPropertyAliasConnection": [
+						"m_rPromptTextResource3",
+						{
+							"originalProperty": "m_rPromptTextResource",
+							"originalEntity": "cafea96915e90583"
+						}
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"52384c6bdd6e8759",
+				{
+					"AddPropertyAliasConnection": [
+						"m_sPromptDescriptionText",
+						{
+							"originalProperty": "m_sPromptDescriptionText",
+							"originalEntity": "cafea96915e90583"
+						}
+					]
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe4cce00c43e20",
+				{
+					"parent": "52384c6bdd6e8759",
+					"name": "HeldPoison",
+					"factory": "[modules:/zentity.class].pc_entitytype",
+					"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe57d53f5ebb41",
+				{
+					"parent": "cafe4cce00c43e20",
+					"name": "HeroItemCondition_HoldingCompatiblePoison",
+					"factory": "[modules:/zheroitemcondition.class].pc_entitytype",
+					"blueprint": "[modules:/zheroitemcondition.class].pc_entityblueprint",
+					"properties": {
+						"m_bCheckEquippedItem": {
+							"type": "bool",
+							"value": true
+						},
+						"m_bCheckInventory": {
+							"type": "bool",
+							"value": false
+						},
+						"m_eCheckKeywordsMode": {
+							"type": "ZHeroItemCondition.ECheckKeywordsMode",
+							"value": "ECKM_Any"
+						},
+						"m_rKeywords": {
+							"type": "SEntityTemplateReference",
+							"value": null,
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafea96915e90583",
+				{
+					"parent": "cafe4cce00c43e20",
+					"name": "Interaction_Subaction_UseHeldPoison",
+					"factory": "[assembly:/_pro/design/gamecore/interactionbase.template?/interaction_subaction_noinvestigate.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/gamecore/interactionbase.template?/interaction_subaction_noinvestigate.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_ConditionList_Usable": {
+							"type": "TArray<SEntityTemplateReference>",
+							"value": [
+								"fdbe252f2112b7b7",
+								"cafe57d53f5ebb41"
+							],
+							"postInit": true
+						},
+						"m_ConditionList_Visible": {
+							"type": "TArray<SEntityTemplateReference>",
+							"value": [
+								"fdbe252f2112b7b7",
+								"cafe57d53f5ebb41"
+							],
+							"postInit": true
+						},
+						"m_sPromptText": {
+							"type": "ZString",
+							"value": "Emetic"
+						},
+						"m_bIsIllegal": { "type": "bool", "value": true },
+						"m_bCanBeOperatedWithItemsInHand": {
+							"type": "bool",
+							"value": true
+						},
+						"m_eActionType": {
+							"type": "EActionType",
+							"value": "AT_USE_NORMAL"
+						},
+						"m_RuntimeNetworkResourceID": {
+							"type": "ZRuntimeResourceID",
+							"value": {
+								"resource": "[assembly:/animationnetworks/hitman01/tampering/hm_interact_vial_bottle_100cm.aln].pc_rtn",
+								"flag": "9F"
+							}
+						},
+						"m_rPromptTextResource": {
+							"type": "ZRuntimeResourceID",
+							"value": {
+								"resource": "[assembly:/localization/hitman6/conversations/ui/pro/setpieces.sweetmenutext?/setpieces_localization_prompt_poison.sweetline].pc_sweetline",
+								"flag": "5F"
+							}
+						},
+						"m_eActionGroupIcon": {
+							"type": "EUIActionGroupIcon",
+							"value": "EUIAGI_Poison"
+						},
+						"m_rNonExecutableDescriptionResource": {
+							"type": "ZRuntimeResourceID",
+							"value": {
+								"resource": "[assembly:/localization/hitman6/conversations/ui/pro/hud.sweetmenutext?/ui_actions_poison_missing.sweetline].pc_sweetline",
+								"flag": "5F"
+							}
+						},
+						"m_pIllegalCondition": {
+							"type": "SEntityTemplateReference",
+							"value": {
+								"ref": "f76668a29ce06283",
+								"externalScene": null,
+								"exposedEntity": "OutputValue"
+							}
+						},
+						"m_rPromptDescriptionTextPassiveResource": {
+							"type": "ZRuntimeResourceID",
+							"value": {
+								"resource": "[assembly:/localization/hitman6/conversations/ui/pro/setpieces.sweetmenutext?/setpieces_localization_prompt_poison.sweetline].pc_sweetline",
+								"flag": "5F"
+							}
+						},
+						"m_vrMotionProgress": {
+							"type": "SEntityTemplateReference",
+							"value": "cff7e798927c53be"
+						},
+						"m_rVrPromptLocationOverride": {
+							"type": "SEntityTemplateReference",
+							"value": "470fbfbcb42a3b8e"
+						},
+						"m_rContextLocation": {
+							"type": "SEntityTemplateReference",
+							"value": null
+						},
+						"m_rContextObjectSpatial": {
+							"type": "SEntityTemplateReference",
+							"value": null
+						},
+						"m_pPerceptibleSpatial": {
+							"type": "SEntityTemplateReference",
+							"value": null
+						},
+						"m_rUsableConditionKeywordsA": {
+							"type": "SEntityTemplateReference",
+							"value": null
+						},
+						"m_fAdditionalAlignRadius": {
+							"type": "float32",
+							"value": 0
+						},
+						"m_bOverrideInteractionRange": {
+							"type": "bool",
+							"value": false
+						},
+						"m_fOverrideInteractionRangeValue": {
+							"type": "float32",
+							"value": 1.5
+						},
+						"m_rUsableConditionKeywordsB": {
+							"type": "SEntityTemplateReference",
+							"value": null
+						},
+						"m_eUsableConditionKeywordsBehaviorA": {
+							"type": "EKeywordSetBehavior",
+							"value": "EKWSB_Any"
+						},
+						"m_eUsableConditionKeywordsBehaviorB": {
+							"type": "EKeywordSetBehavior",
+							"value": "EKWSB_None"
+						},
+						"m_bCanBeOperatedFromAnyAngle": {
+							"type": "bool",
+							"value": false
+						},
+						"m_bIgnoreCollision": {
+							"type": "bool",
+							"value": true
+						},
+						"m_bApplyPromptDescriptionText": {
+							"type": "bool",
+							"value": false
+						},
+						"m_rPromptDescriptionTextResource": {
+							"type": "ZRuntimeResourceID",
+							"value": null
+						},
+						"m_sPromptDescriptionText": {
+							"type": "ZString",
+							"value": ""
+						},
+						"m_eInputAction": {
+							"type": "EHM5GameInputFlag",
+							"value": "eGameInputActionShoot"
+						},
+						"m_rKeywords": {
+							"type": "SEntityTemplateReference",
+							"value": null
+						}
+					},
+					"events": {
+						"Started": {
+							"SetFalse": ["f1746163d78df18d"],
+							"In": ["17ae04fdf7f9a428"],
+							"Trigger": ["16386d9013eea37d"]
+						},
+						"ItemUsed": { "SetItem": ["2ac79f64ea498eb8"] },
+						"AnimEvent_Generic00": {
+							"In": ["728f4f9481bd6d9d"]
+						},
+						"RH_Place": { "In": ["728f4f9481bd6d9d"] },
+						"Completed": {
+							"ConsumeFromInventory": ["2ac79f64ea498eb8"]
+						}
+					},
+					"outputCopying": {
+						"ItemUsed": { "ItemUsed": ["52384c6bdd6e8759"] }
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe8692f3507cba",
+				{
+					"parent": "cafe4cce00c43e20",
+					"name": "InvertedCondition_UseItemSelector",
+					"factory": "[modules:/zinvertedcondition.class].pc_entitytype",
+					"blueprint": "[modules:/zinvertedcondition.class].pc_entityblueprint",
+					"properties": {
+						"m_rCondition": {
+							"type": "SEntityTemplateReference",
+							"value": "cafe57d53f5ebb41",
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe4e1b4a4ccd49",
+				{
+					"parent": "cafe4cce00c43e20",
+					"name": "ValueBool_Operation_ShowItemSelector",
+					"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_eEvaluation": {
+							"type": "ZValueBool_Operation_Signal.EEvaluationType",
+							"value": "ALL"
+						},
+						"m_aValues": {
+							"type": "TArray<SEntityTemplateReference>",
+							"value": [
+								"fdbe252f2112b7b7",
+								"cafe8692f3507cba"
+							],
+							"postInit": true
+						}
+					}
+				}
+			]
+		}
+	],
+	"patchVersion": 6
+}

@@ -7,7 +7,7 @@
   "authors": [
     "Charc0al"
   ],
-  "frameworkVersion": "2.33.45",
+  "frameworkVersion": "2.33.1",
   "options": [
     {
       "name": "Generic",
@@ -31,6 +31,16 @@
       ]
     },
     {
+      "name": "Immersive door inputs",
+      "tooltip": "Press Fire to use a held crowbar, lockpick or keycard hacker without selecting an item. Includes Hokkaido RFID panels. Card readers always prefer a matching keycard.",
+      "group": "main",
+      "type": "checkbox",
+      "enabledByDefault": false,
+      "contentFolders": [
+        "content/immersive"
+      ]
+    },
+    {
       "name": "Card Reader",
       "tooltip": "Makes card reader instant press by switching it to the Open Door button",
       "group": "main",
@@ -48,6 +58,16 @@
       "enabledByDefault": true,
       "contentFolders": [
         "content/poison"
+      ]
+    },
+    {
+      "name": "Immersive Poison Inputs",
+      "tooltip": "Press Fire to use a compatible poison or poison dagger in hand. Otherwise, choose an item as usual.",
+      "group": "main",
+      "type": "checkbox",
+      "enabledByDefault": false,
+      "contentFolders": [
+        "content/immersivepoison"
       ]
     },
     {
