@@ -1,0 +1,150 @@
+{
+	"tempHash": "005653C610EB42B6",
+	"tbluHash": "008C8B996DDDFDF8",
+	"patch": [
+		{
+			"SubEntityOperation": [
+				"8dd35bee3be5ad1d",
+				{
+					"AddProperty": [
+						"m_aDirectToolAConditions",
+						{
+							"type": "TArray<SEntityTemplateReference>",
+							"value": ["cafe9bc50b186826"],
+							"postInit": true
+						}
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"8dd35bee3be5ad1d",
+				{
+					"AddProperty": [
+						"m_aDirectToolBConditions",
+						{
+							"type": "TArray<SEntityTemplateReference>",
+							"value": ["cafebef32649877f"],
+							"postInit": true
+						}
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"8dd35bee3be5ad1d",
+				{
+					"AddProperty": [
+						"ForcedPickerVisible",
+						{
+							"type": "SEntityTemplateReference",
+							"value": "cafe68a4d6eb710b"
+						}
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"8dd35bee3be5ad1d",
+				{
+					"AddProperty": [
+						"ForcedPickerToolConditions",
+						{
+							"type": "TArray<SEntityTemplateReference>",
+							"value": ["cafe68a4d6eb710b"]
+						}
+					]
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe0350b7898eb9",
+				{
+					"parent": "0e4351b1fb6d5a7a",
+					"name": "HeldKeycardHacker",
+					"factory": "[modules:/zentity.class].pc_entitytype",
+					"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe9bc50b186826",
+				{
+					"parent": "cafe0350b7898eb9",
+					"name": "HeroItemCondition_HoldingIllegalScrambler",
+					"factory": "[modules:/zheroitemcondition.class].pc_entitytype",
+					"blueprint": "[modules:/zheroitemcondition.class].pc_entityblueprint",
+					"properties": {
+						"m_bCheckEquippedItem": {
+							"type": "bool",
+							"value": true
+						},
+						"m_bCheckInventory": {
+							"type": "bool",
+							"value": false
+						},
+						"m_eCheckKeywordsMode": {
+							"type": "ZHeroItemCondition.ECheckKeywordsMode",
+							"value": "ECKM_Any"
+						},
+						"m_rKeywords": {
+							"type": "SEntityTemplateReference",
+							"value": "36f00a2501dcf6d8",
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafebef32649877f",
+				{
+					"parent": "cafe0350b7898eb9",
+					"name": "HeroItemCondition_HoldingLegalScrambler",
+					"factory": "[modules:/zheroitemcondition.class].pc_entitytype",
+					"blueprint": "[modules:/zheroitemcondition.class].pc_entityblueprint",
+					"properties": {
+						"m_bCheckEquippedItem": {
+							"type": "bool",
+							"value": true
+						},
+						"m_bCheckInventory": {
+							"type": "bool",
+							"value": false
+						},
+						"m_eCheckKeywordsMode": {
+							"type": "ZHeroItemCondition.ECheckKeywordsMode",
+							"value": "ECKM_Any"
+						},
+						"m_rKeywords": {
+							"type": "SEntityTemplateReference",
+							"value": "9554c8903fd735cf",
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafe68a4d6eb710b",
+				{
+					"parent": "0e4351b1fb6d5a7a",
+					"name": "ValueBool_ItemPickerDisabled",
+					"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_bValue": { "type": "bool", "value": false }
+					}
+				}
+			]
+		}
+	],
+	"patchVersion": 6
+}

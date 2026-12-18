@@ -2,12 +2,12 @@
   "$schema": "https://raw.githubusercontent.com/atampy25/simple-mod-framework/main/Mod%20Manager/src/lib/manifest-schema.json",
   "version": "1.4.1",
   "id": "Charc0al.NoHoldButtons",
-  "name": "No Hold Buttons",
+  "name": "No Button Holds",
   "description": "Switches out a bunch of long-press button prompts with with normal press",
   "authors": [
     "Charc0al"
   ],
-  "frameworkVersion": "2.33.45",
+  "frameworkVersion": "2.33.1",
   "options": [
     {
       "name": "Generic",
@@ -88,6 +88,33 @@
       "enabledByDefault": true,
       "contentFolders": [
         "content/freelancer"
+      ]
+    },
+    {
+      "name": "Vanilla",
+      "tooltip": "No changes. Interacting with doors, poison sources etc always opens the inventory wheel.",
+      "group": "Immersive Item Interactions",
+      "type": "select",
+      "enabledByDefault": true
+    },
+    {
+      "name": "Immersive",
+      "tooltip": "Allows you to hold a crowbar, lockpick, poison, or key hacker to immediately interact with doors and poison sources using that item without opening the inventory wheel. Interacting empty handed still opens the inventory wheel like vanilla.",
+      "group": "Immersive Item Interactions",
+      "type": "select",
+      "enabledByDefault": false,
+      "contentFolders": [
+        "content/immersive"
+      ]
+    },
+    {
+      "name": "Immersive Forced",
+      "tooltip": "Same as the Immersive option except the vanilla inventory wheel is removed. You MUST hold a crowbar in hand to break open a door with it, etc.",
+      "group": "Immersive Item Interactions",
+      "type": "select",
+      "enabledByDefault": false,
+      "contentFolders": [
+        "content/immersiveforced"
       ]
     },
     {
